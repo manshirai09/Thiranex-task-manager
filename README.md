@@ -272,7 +272,14 @@ Sensitive information is not uploaded to GitHub.
 
 **Manshi Rai**
 
-MERN Stack Developer
+🎓 B.Tech Computer Science Student
+
+💻 Full Stack Developer
+
+🔗 GitHub: https://github.com/manshirai09
+
+💼 LinkedIn: *https://www.linkedin.com/in/manshi-rai09/*
+
 
 ---
 
